@@ -10,6 +10,6 @@
   "devDependencies": {
     "clean-css": "^5.3.3",
     "rtlcss": "^4.3.0",
-    "terser": "^5.31.0"
+    "terser": "^5.51.3"
   }
 }
